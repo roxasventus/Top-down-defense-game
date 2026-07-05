@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee3aeec1e3bc90744896761d2e573a26, type: 3}
+  m_Name: WD_Wave03
+  m_EditorClassIdentifier: Assembly-CSharp::WaveData
+  waveId: wave_03
+  displayName: Wave 3
+  entries:
+  - enemyData: {fileID: 11400000, guid: 73f5a97b46c4ee24098cfacea30c034a, type: 2}
+    count: 18
+    spawnInterval: 0.85
+  - enemyData: {fileID: 11400000, guid: e1817f66a6908f541abc0f2131f2fd13, type: 2}
+    count: 12
+    spawnInterval: 0.95
+  - enemyData: {fileID: 11400000, guid: f0c306bff7e33a44a9df5fd943a07c37, type: 2}
+    count: 8
+    spawnInterval: 3
+  - enemyData: {fileID: 11400000, guid: 45c3ceda942aeb144a6e99e48ec4c06d, type: 2}
+    count: 1
+    spawnInterval: 1
+  delayBeforeWave: 0.5

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ff0a84a22825264cb0a0837f536e234, type: 3}
+  m_Name: ED_ArmorGolem
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyId: armor_golem
+  displayName: "\uC544\uBA38 \uACE8\uB818"
+  icon: {fileID: 0}
+  enemyPrefab: {fileID: 7650250005366743354, guid: cb2c8086b6dbb164aae7ca50641a2bb3, type: 3}
+  maxHp: 160
+  moveSpeed: 0.5
+  coreDamage: 2
+  rewardGold: 22
+  isBoss: 0

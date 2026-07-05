@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcdb8167aed28674cadeb4af66705922, type: 3}
+  m_Name: TD_FrostAngel
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  towerId: frost_angel
+  displayName: "\uD504\uB85C\uC2A4\uD2B8 \uC5D4\uC824"
+  tooltipTitle: "\uD504\uB85C\uC2A4\uD2B8 \uC5D4\uC824"
+  tooltipDescription: "\u201C\uC11C\uB450\uB974\uC9C0 \uB9C8\uC138\uC694. \uCC28\uAC00\uC6B4
+    \uC228\uACB0\uC774 \uAE38\uC744 \uBA48\uCD94\uAC8C \uD560 \uD14C\uB2C8\uAE4C\uC694.\u201D\n\n\uAC10\uC18D
+    \uC9C0\uC6D0 \uB9C8\uBC95\uC18C\uB140.\n\uC801\uC5D0\uAC8C \uD53C\uD574\uB97C
+    \uC8FC\uACE0 \uC774\uB3D9 \uC18D\uB3C4\uB97C \uC7A0\uC2DC \uB0AE\uCDA5\uB2C8\uB2E4.\n\uBE60\uB978
+    \uC801\uC774\uB098 \uBCF4\uC2A4 \uC0C1\uB300\uB85C \uC720\uC6A9\uD569\uB2C8\uB2E4."
+  icon: {fileID: 21300000, guid: 0d6f0472231147c42a7c3aa7a44287fb, type: 3}
+  towerPrefab: {fileID: 1203270489296145568, guid: 086499b93096ba94483ab18cbc6bbaf5, type: 3}
+  cost: 80
+  upgradeCost: 75
+  attackRange: 2.5
+  attackCooldown: 1.2
+  damage: 7
+  attackType: 0

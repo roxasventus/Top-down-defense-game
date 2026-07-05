@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcdb8167aed28674cadeb4af66705922, type: 3}
+  m_Name: TD_StarShooter
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  towerId: star_shooter
+  displayName: "\uC2A4\uD0C0 \uC288\uD130"
+  tooltipTitle: "\uC2A4\uD0C0 \uC288\uD130"
+  tooltipDescription: "\u201C\uBC18\uC9DD\uBC18\uC9DD \uBCC4\uBE5B\uC73C\uB85C \uD558\uB098\uC529
+    \uC815\uD655\uD558\uAC8C \uB9DE\uD600\uC904\uAC8C!\u201D\n\n\uAE30\uBCF8\uD615
+    \uB2E8\uC77C \uACF5\uACA9 \uB9C8\uBC95\uC18C\uB140.\n\uAC00\uC7A5 \uAC00\uAE4C\uC6B4
+    \uC801 \uD558\uB098\uB97C \uBE60\uB974\uAC8C \uACF5\uACA9\uD569\uB2C8\uB2E4.\n\uBE44\uC6A9\uC774
+    \uC800\uB834\uD558\uACE0 \uCD08\uBC18 \uBC29\uC5B4\uC5D0 \uC548\uC815\uC801\uC785\uB2C8\uB2E4."
+  icon: {fileID: 21300000, guid: 6a7f5ab1df25fce4eb2118844036378a, type: 3}
+  towerPrefab: {fileID: 2420246917589777797, guid: 42a6402a7c91a8c468dc6a23d14df59b, type: 3}
+  cost: 50
+  upgradeCost: 60
+  attackRange: 2.6
+  attackCooldown: 1
+  damage: 11
+  attackType: 0
